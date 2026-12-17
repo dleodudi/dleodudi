@@ -82,4 +82,12 @@ I enjoy solving technical challenges, exploring how things work under the hood, 
 
 ----
 
-![](./profile-3d-contrib/profile-night-rainbow.svg)
+----
+
+### 📊 3D Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
+  <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green.svg" width="100%">
+</picture>
