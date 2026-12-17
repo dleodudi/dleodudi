@@ -82,8 +82,6 @@ I enjoy solving technical challenges, exploring how things work under the hood, 
 
 ----
 
-----
-
 ### 📊 3D Contribution Graph
 
 <picture>
