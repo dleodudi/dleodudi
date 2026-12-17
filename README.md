@@ -2,7 +2,7 @@
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Nice ways to reach me
 
 <a href="https://app.notion.com/p/dleodudi/Study-2de1a7e14760436e9e4b63e1e98b4fe1?source=copy_link" target="_blank"><img src="https://img.shields.io/badge/Tech%20Notes-000000?style=flat-square&logo=notion&logoColor=white"/></a>
-<a href="mailto:YOUR_EMAIL" target="_blank"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="mailto:w6352800@naver.com" target="_blank"><img src="https://img.shields.io/badge/w6352800@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white"/></a>
 
 ----
 
